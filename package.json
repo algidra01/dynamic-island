@@ -8,7 +8,7 @@
     "start": "electron .",
     "dist": "electron-builder"
   },
-  "author": "arsla",
+  "author": "algidra01",
   "license": "MIT",
   "build": {
     "appId": "com.arsla.dynamicisland",
