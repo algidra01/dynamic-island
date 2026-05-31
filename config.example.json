@@ -1,0 +1,13 @@
+{
+  "autostart": true,
+  "artwork": true,
+  "lyrics": true,
+  "weather": true,
+  "weatherCity": "",
+  "battery": true,
+  "accent": "#ffb02e",
+  "discord": {
+    "clientId": "",
+    "clientSecret": ""
+  }
+}

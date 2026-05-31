@@ -1,0 +1,37 @@
+{
+  "name": "dynamic-island",
+  "version": "0.1.0",
+  "private": true,
+  "description": "iOS style Dynamic Island overlay for Windows built with Electron",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "author": "arsla",
+  "license": "MIT",
+  "build": {
+    "appId": "com.arsla.dynamicisland",
+    "productName": "Dynamic Island",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "**/*.ps1"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "portable"
+    },
+    "portable": {
+      "artifactName": "DynamicIsland.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^31.7.6",
+    "electron-builder": "^24.13.3"
+  }
+}
